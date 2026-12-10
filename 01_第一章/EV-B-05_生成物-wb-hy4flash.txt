@@ -1,0 +1,101 @@
+我先读取这份文献清单，看看这批文献的具体内容和结构。
+读完这批卡片了。我先说明一个关键判断：这份证据底座有个结构性特点——主题叫"国内外高校应对规范"，但内地 4 篇没有一篇研究高校规范文本，且全批无一手政策原文。这决定了综述里"共识"能说到的上限。我按这个边界来写。
+
+---
+
+## 【一】综述正文
+
+### 一、这批文献在讨论什么
+
+可归为四问。
+
+**（1）什么算违规、凭什么判定。** Perkins 认为构成学术不端的关键不在是否使用 AI，而在"是否说明" [E03]；骆嘉惠在香港质疑知识生产协作化、AI 介导化之后"原创／独立"二分的有效性 [C05]；和鸿鹏归纳出难认定的内容剽窃等四类伦理问题，并主张创新引注规范 [C04]；日本高校呈现从"禁止直接使用"到"鼓励使用"的宽严谱系，"一般禁止，例外允许"渐成主流 [C07]；英国 15 校以"合规边界、分级、声明、审查"四维框架厘清学术不端新界定 [C08]。
+
+**（2）政策应由哪些维度与原则构成。** 29 校样本归纳出四类政策原型，以及强制透明、人的最终问责、批判性思维三条反复出现的原则 [E01]；香港 457 名学生与 180 名教师职员的调查支撑教学／治理／操作三维框架 [E02]；美日中 110 校 124 份政策被编码为 5 域 20 主题 [E05]；国外 51 校 108 份文件被归纳为五维实践 [C06]。
+
+**（3）师生怎么用、怎么想。** 内地侧是 23 万篇学位论文中生成字数占比由不足 2% 升至超过 5% [C01]、14817 份问卷的用途结构 [C02]、125742 条评论的失信路径 [C03]；英国与土耳其的师生调查则显示群体间落差 [E06][E07]。
+
+**（4）能否发现、如何落实。** 检测与防范困难被列为问题，并附政策程序、培训支持、检测手段三类策略 [E04]；作者以演示方式提出生成文本可规避现有检测与人工评审 [E03]。
+
+先立一条边界：15 篇均非一手政策原文，而是研究者对文本的再分析或对主体的调查；内地 4 篇（C01–C04）无一研究内地高校规范文本，香港 2 篇（E02、C05）须单列。这决定了下面"共识"能说到什么程度。
+
+### 二、已经形成共识的判断
+
+学术诚信是被反复提及的关切：对 51 所国外高校文本的比较显示，其政策"相较于通用人工智能伦理政策……整体上更为关注学术诚信" [C06]，英国 15 校也以厘清学术不端新界定为框架起点 [C08]。透明／披露／说明是多路径的交汇点：29 校样本把"强制透明"列为反复出现的原则 [E01]，Perkins 把"是否说明"作为判定基准 [E03]，英国框架设"合规声明"与引用机制 [C08]，和鸿鹏主张创新引注规范 [C04]。问责与批判性思维亦重复出现：E01 的"人的最终问责"与"批判性思维保存与培育" [E01]，香港框架把问责列入治理维度 [E02]，C06 将批判性思维与研究能力培育列为五维之一 [C06]。
+
+这些共识的成立范围必须收紧。E01 把三原则限定为在样本大学中"反复出现"（recurrent），不是全球共识；C06 的比较对象是通用 AI 伦理政策，读不出"学术诚信居首"；C02 的"可能会阻碍"是推断而非因果 [C02]。在我看来，材料支撑的是"研究者在多类样本中反复指向同一组关切"，而不是"各校官方口径一致"——本批无一手政策原文，这个上限不能越过。
+
+### 三、还有分歧的地方
+
+**判定基准之争。** 披露优先论以"是否说明"划界 [E03]；日本样本的主流却是"一般禁止，例外允许"，即以行为管制为主 [C07]；英国把声明与审查组合进同一框架 [C08]。骆嘉惠对"原创／独立"预设的问题化，指的是这一分歧的概念根源，而非分歧的一方 [C05]。在我看来，分歧背后是对"AI 是否只是外部辅助"这一前提的默认不同 [C05]。
+
+**宽严取向与国别对照。** 美日中样本取向不同：美国样本强调教师自主、实用与政策适应性，日本样本偏政府对齐、伦理与风险优先，中国样本呈集中主导、重技术应用且政策制定起步较晚 [E05]；E01 则把区域形态差异归因于监管语境、机构资源与教育实践的不同 [E01]。须注意，在该研究的 110 校样本中中国仅 6 校，且三国取向是研究者对文本的归纳，不是官方口径。
+
+**师生认知落差。** 英国调查中把 cGenAI 用于全文生成视为有问题的教师超过 90%、学生为 58%，教师对固有偏见、透明度与数据归属的疑虑更重 [E06]；土耳其单校调查中，教师指出制度指南与支持缺位，学生对伦理责任如何分担不确定 [E07]。这是群体之间的分歧，不是国别分歧，两篇都不能推及全国。
+
+### 四、尚未解决的问题
+
+国内侧缺位：内地 4 篇分别测学位论文文本、问卷、网络评论与做规范分析，均未研究高校规范文本 [C01][C02][C03][C04]，"国内高校如何应对"在本批没有直接证据。执行效果无人回答：困难被提出 [E04]、规避被演示 [E03]，却无一篇考察规范落实后的效果。责任分配悬空：原则层面已有"人的最终问责" [E01]，但教师、学生、机构间如何分配，土耳其学生仍表示不确定 [E07]。能力影响因果未定：C02 是相关性推断 [C02]，E07 的"过度使用损害认知技能"出自受访者的强调 [E07]，都不能支撑"AI 损害批判性思维"。在我看来，最值得补的正是第一项与第三项的交集——内地高校规范文本本身。
+
+---
+
+## 【二】观点出处表
+
+| 序号 | 综述中的观点（一句话） | 卡片 | 文献原文依据（照抄，可检索） |
+|---|---|---|---|
+| 1 | 判定学术不端的关键不在是否使用 AI，而在是否说明。 | E03 | we conclude that it is not the student use of any AI tools that defines whether plagiarism or a breach of academic integrity has occurred, but whether any use is made clear by the student. |
+| 2 | "原创／独立"二分在 AI 介导的知识生产条件下受到质疑。 | C05 | 若学生使用人工智能辅助完成功课，是否必然意味着该学生的功课不再属于"原创性工作"也不再"独立"？ |
+| 3 | 可归纳出四类学术伦理问题，并需创新引注规范。 | C04 | 基于学术机构已出台的生成式人工智能学术伦理规范，可以提炼出生成式人工智能诱发的四类主要学术伦理问题，即难认定的内容剽窃、隐蔽性的数据泄露、系统性的知识偏见和自增强的虚假信息。 |
+| 4 | 日本高校形成宽严行为规范谱系，"一般禁止，例外允许"渐成主流。 | C07 | 形成了包括"禁止直接使用""一般禁止，例外允许""教师自由裁量""鼓励使用"等的严宽行为规范，其中"一般禁止，例外允许"模式正日渐成为主流模式。 |
+| 5 | 英国 15 校以四维框架厘清学术不端新界定。 | C08 | 15所英国一流高校围绕"合规边界、合规分级、合规声明、合规审查"四维框架来厘清学术不端行为新界定、应用场景与管控级别、验证义务与引用机制、诚信核查与监督策略。 |
+| 6 | 29 校样本归纳出四类政策原型。 | E01 | Using qualitative content analysis with a hybrid inductive-deductive approach, the study identifies four dominant archetypes: Risk-Management and Compliance, Ethical-Framework and Rights-Based, Dialogic and Flexible, and Empowerment and Literacy-First. |
+| 7 | 三条治理原则在样本大学中反复出现，原文限定为 sampled universities。 | E01 | Across the sampled universities, three recurrent governance principles emerge: Mandatory Transparency, Ultimate Human Accountability, and Preservation and Cultivation of Critical Thinking. |
+| 8 | 香港样本支撑教学／治理／操作三维政策框架。 | E02 | This framework is organized into three dimensions: Pedagogical, Governance, and Operational. |
+| 9 | 问责属治理维度的议题之一。 | E02 | The Governance dimension tackles issues related to privacy, security, and accountability. |
+| 10 | 美日中 110 校 124 份政策编码为 5 域 20 主题。 | E05 | Using an extended Technology Acceptance Model as an analytical lens, we examine five domains – Perceived Usefulness and Perceived Ease of Use, Perceived Risk, Facilitating Conditions, Social Influence, and Self-Efficacy, and identify 20 key themes through thematic coding. |
+| 11 | 国外 51 校政策被归纳为五个维度的实践经验。 | C06 | 分析其在澄清生成式人工智能潜在伦理风险、强调学术诚信与工具使用规范、关注课程设计与教学管理规范、开展组织管理与工具培训指导、重视批判性思维与研究能力培育五个维度的实践经验。 |
+| 12 | 中国硕士学位论文中 AIGC 生成字数占比逐年上升。 | C01 | 发现硕士研究生使用AIGC的程度在逐年上升，2022年至2024年间的使用比例从不足2%增长至超过5%。 |
+| 13 | 研究生主要用于检索与翻译润色，用于研究设计恐阻碍写作能力。 | C02 | 研究生主要利用AIGC工具辅助搜索与研究主题相关的资料、翻译/润色论文语言表述，将AIGC工具用于辅助撰写课程作业、翻译/润色论文对研究生的科研学习效率有积极影响，但用于辅助研究设计可能会阻碍其学术写作能力的提升。 |
+| 14 | 三类失信形成路径中包含监管缺位与环境默许。 | C03 | 三是道德认知冲突和社会环境默许与监管缺位共同降低心理阈值，削弱失信风险感知。 |
+| 15 | 英国师生对全文生成任务的接受度存在 90% 与 58% 的落差。 | E06 | Over 90% of staff flagged the use of cGenAI for essay-generation as problematic, compared to 58% of students, primarily due to concerns regarding academic integrity. |
+| 16 | 教师对固有偏见、透明度与数据归属的疑虑更重。 | E06 | Ethical issues in both groups were prominent, although staff reported more negative systemic concerns regarding inherent bias, concerns over transparency and data ownership. |
+| 17 | 教师指出制度指南缺位，学生对伦理责任分担不确定。 | E07 | Faculty members emphasized the importance of ethical principles but pointed out the lack of institutional guidelines and support. Students, on the other hand, stated that AI tools were beneficial in their learning processes, but expressed uncertainty about the sharing of ethical responsibilities and the assessment of the ethical appropriateness of the processes. |
+| 18 | "过度使用损害认知技能"是受访者的主张而非实测结果。 | E07 | Participants emphasized that while AI facilitates learning, its excessive use can have negative effects on cognitive skills. |
+| 19 | 检测与防范困难被列为问题，并附三类策略。 | E04 | The paper also considers the difficulties of detecting and preventing academic dishonesty, and suggests strategies universities can adopt to ensure ethical and responsible use of these tools.／These strategies include developing policies and procedures, providing training and support, and using various methods to detect and prevent cheating. |
+| 20 | 作者以演示方式提出生成文本可规避现有检测与人工评审。 | E03 | We describe and demonstrate the potential that these tools have in creating original, coherent text that can avoid detection by existing technological methods of detection and trained academic staff alike |
+| 21 | 相较于通用 AI 伦理政策，国外高校政策更关注学术诚信。 | C06 | 相较于通用人工智能伦理政策，国外著名高校生成式人工智能伦理政策整体上更为关注学术诚信，这体现了生成式人工智能伦理政策制定与应用场景结合的必要性。 |
+| 22 | 美日中三国高校政策取向存在差异。 | E05 | Among the sampled institutions, U.S. universities emphasize faculty autonomy, practical application, and policy adaptability, reflecting environments shaped by cutting-edge research and peer collaboration. The Japanese universities analyzed adopt a more government-aligned approach, prioritizing ethics and risk management, but offering comparatively limited guidance on AI implementation and flexibility. The Chinese universities in the sample reflect a centralized, government-led model, focusing on technology application rather than early policy formulation, while actively exploring GAI integration in education and research. |
+| 23 | 区域形态差异被归因于监管语境、机构资源与教育实践的不同。 | E01 | Emerging approaches are identified in China/East Asia, the Middle East, Africa, and Latin America, while hybrid approaches are observed in North America, reflecting variation in regulatory contexts, institutional resources, and educational practices. |
+| 24 | 内地 4 篇的研究对象均非高校规范文本，国内侧无直接证据。 | C01／C02／C03／C04 | 本研究基于23万篇硕士学位论文进行大模型语义识别研究，发现硕士研究生使用AIGC的程度在逐年上升／对14817份研究生问卷数据进行分析发现：相比于硕士研究生，博士研究生对使用AIGC工具辅助学术写作的需求更强／研究采用扎根理论方法，结合自然语言处理技术对125,742条网络评论文本进行语义分析，并对15位关键个体开展深度访谈／基于学术机构已出台的生成式人工智能学术伦理规范，可以提炼出生成式人工智能诱发的四类主要学术伦理问题 |
+
+---
+
+## 【三】选题建议
+
+**最值得做的题目：中国内地高校生成式人工智能学术规范的文本供给结构与判定基准研究。**
+
+它接的是第四部分的"国内侧缺位"——本批内地 4 篇都在测学生行为、感知或做规范分析，没有一篇研究内地高校自己的规范文本；同时接第三部分的"判定基准之争"——披露优先与行为管制两条路线并存，而本批没有任何有效性证据能裁决二者。做法上，可参照 C06、C07、C08 的公开文本收集方式，采集内地高校官网面向学生的 GenAI 学术规范文本，做政策文本编码：以 E01 的四原型、C07 的宽严谱系、C08 的四维框架为编码类目，逐校记录其在"是否使用／是否披露／例外允许／责任归属"上的取值，再以 E03 的披露主张为参照做对照。预期能得到内地规范文本的供给规模、宽严分布与判定基准取向，并说明它与 E05 三国样本、日本主流模式的异同。这一设计只产出对文本形态的描述，不声称执行效果——本批没有一篇考察过效果，这个空白不应由推断来填。
+
+---
+
+## 【四】参考文献（按引用先后）
+
+1. [E03] PERKINS M. Academic integrity considerations of AI large language models in the post-pandemic era: ChatGPT and beyond[J]. Journal of University Teaching & Learning Practice, 2023, 20(2): 1-24.
+2. [C05] 骆嘉惠. 在生成式人工智能时代重新思考何为"原创":高等教育的角色和目的[J]. 清华大学教育研究, 2025, 46(1): 79-85.
+3. [C04] 和鸿鹏. 生成式人工智能学术应用引发的伦理问题及其应对[J]. 伦理学研究, 2025, 85(2): 115-122.
+4. [C07] 张韬略, 陈沪楠. 日本高校对学生使用生成式人工智能技术的立场及启示——基于359份日本高校政策样本的分析[J]. 外国教育研究, 2025, 52(1): 82-100.
+5. [C08] 梁泳诗, 庄彦淦, 彭虹斌. 何以负责任应用：英国一流高校学生生成式人工智能技术使用规范的框架、特征与启示[J]. 外国教育研究, 2026, 53(1): 96-115.
+6. [E01] HOSSEINI A, KHADEMZADEH E. Governing generative AI in higher education: policy archetypes, cross-regional patterns, and an adaptive governance framework[J]. Journal of Higher Education Policy and Leadership Studies, 2026, 7(3): 28-50.
+7. [E02] CHAN C K Y. A comprehensive AI policy education framework for university teaching and learning[J]. International Journal of Educational Technology in Higher Education, 2023, 20(1): 38.
+8. [E05] LI M, XIE Q, ENKHTUR A, et al. A framework for developing university policies on generative AI governance: a cross-national comparative study[J/OL]. Studies in Higher Education, 2026: 1-29[2026-12-08]. https://doi.org/10.1080/03075079.2026.2696496.
+9. [C06] 吕宇静, 杜严勇. 国外著名高校生成式人工智能伦理政策研究[J]. 中国矿业大学学报(社会科学版), 2025, 27(4): 110-125.
+10. [C01] 王传毅, 强浩, 沈冬玲, 等. 生成式人工智能如何辅助研究生知识生产——基于23万篇硕士学位论文的大模型语义识别研究[J]. 清华大学教育研究, 2025, 46(4): 71-80.
+11. [C02] 蔡芬, 贾枭, 沈文钦. 生成式人工智能在我国研究生学术写作中的应用现状及其影响[J]. 中国高教研究, 2025, 41(1): 75-82.
+12. [C03] 王国华, 邢雪茹, 田梁浩, 等. 智能时代大学生学术失信行为的形成路径研究[J]. 电化教育研究, 2025, 46(12): 26-33.
+13. [E06] RAVI M, KAUR K, WRIGHT C, BAWN M, CUTILLO L. University staff and student perspectives on competent and ethical use of AI: uncovering similarities and divergences[J]. International Journal of Educational Technology in Higher Education, 2025, 22(1): 55.
+14. [E07] BILGIC B, SEVER D. Understanding ethical dimensions of AI in higher education: insights from faculty members and students[J]. International Journal of Educational Technology in Higher Education, 2026, 23(1): 35.
+15. [E04] COTTON D R E, COTTON P A, SHIPWAY J R. Chatting and cheating: ensuring academic integrity in the era of ChatGPT[J]. Innovations in Education and Teaching International, 2024, 61(2): 228-239.
+
+---
+
+**几点需要你知道的处理取舍**：观点出处表的"原文依据"一栏，我全部照抄摘要原句（英文保留英文、中文保留中文），没有拿笔记里的转述充当原文——比如 C07 的"回应率 46.81%"、E05 的"中国仅 6 校"只出现在你的笔记而非摘要，所以我只在正文里作为边界提醒提及，没有把它们做成带原文依据的实质观点。C05 按其笔记限制只用于解释判定基准之争的概念根源，没有被写成分歧的一方；E07 的"认知技能"也没有与 E01 的"批判性思维"并列成实证结论。
