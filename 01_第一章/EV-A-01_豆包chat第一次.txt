@@ -17,7 +17,7 @@
 
 **其二，检测能否作为认定依据。**检测以 AI 查 AI，同一篇论文在不同系统可得出 7% 与 70% 的悬殊结果，人工修改后 "AI 率" 反而上升；王益彬等指出，以检出率为失范标准已出现误判与数字鸿沟，长期会侵蚀规则本身的正当性[新华网](https://www.news.cn/local/20250702/7d0f562a4efe424cb3a9f46c85319707/c.html)[中国高教研究](https://zggjyj.cahe.edu.cn/CN/Y2025/V41/I12)。但基层仍普遍以 "AI 率" 卡答辩，制度目标与技术能力明显错配。
 
-**其三，披露要求：形式合规还是实质透明。**Cotton 等与 Perkins 均主张，构成不端的不是使用工具本身，而是使用是否被清晰说明[Taylor & Francis Online](https://www.tandfonline.com/doi/pdf/10.1080/14703297.2023.2190148)[OAPA](https://open-publishing.org/journals/index.php/jutlp/article/view/635)；然而 "说明到什么程度" 缺乏统一标准，不同高校的披露口径差异明显。
+**其三，披露要求：形式合规还是实质透明。**Cotton 等与 Perkins 均主张，构成不端的不是使用工具本身，而是使用是否被清晰说明[Taylor & Francis Online](https://www.tandfonline.com/doi/pdf/10.1080/14703297.2023.2190148)[OAPA](https://open-publishing.org/journals/index.php/jutlp/article/view/635)；然而 "说明到什么程度" 缺乏统一标准，各出版机构的具体规定 "尚未达成共识"[国家科研论文和科技信息高端交流平台](https://search.napstic.cn/literature/periodical/010zgkjqkyj202410002)。清单越细，合规成本越高，也越易催生 "为披露而披露"。
 
 **其四，治理取向与责任分配。**国际文献呈现两种路径：以学术诚信框架约束使用，或以 "未来适应" 为名开放使用并改造评价；教科文组织把主要义务指向国家监管与平台责任，我国校级文本则主要约束师生，责任向个体下沉。中国采取 "法律兜底＋校级强约束" 的文件治理，见效快，但学科细则与申诉机制不足；且《学位法》草案曾写 "使用人工智能代写"、正式文本删去该表述，如何将 AI 参与解释进 "代写" 仍需教义学补充[中国高校科技期刊集群服务平台](https://cjournal.hep.com.cn/1001-5744/CN/PDF/1190597110183317803)。
 
