@@ -1,0 +1,274 @@
+【文献底座：15 篇】
+
+本文件是文献分析任务的证据来源，共 15 篇，每篇一张卡片。
+
+卡片只有三个部分：著录、摘要、笔记。著录供引注与查证，摘要供引用，笔记是结构化的阅读备注（语种、对象与样本、证据层级、锚点、限制、可支撑与不可支撑），供判断该篇能用到什么程度。
+
+摘要均为期刊或出版社发布的摘要原文。
+
+──────────────── 语料总览 ────────────────
+
+| 卡片码 | 文献 | 语种 | 国别／区域 | 样本 | 层级 |
+|---|---|---|---|---|---|
+| E01 | Hosseini & Khademzadeh 2026 | 英 | 跨区域 | 29 所大学 | L2 |
+| E02 | Chan 2023 | 英 | 中国香港 | 457 生 + 180 师 | L3 |
+| E03 | Perkins 2023 | 英 | 无（论证） | 无 | L3 |
+| E04 | Cotton et al. 2024 | 英 | 英国 | 无（评论） | L3 |
+| E05 | Li et al. 2026 | 英 | 美／日／中 | 110 校 124 份 | L2 |
+| E06 | Ravi et al. 2025 | 英 | 英国 | 师生对比调查 | L3 |
+| E07 | Bilgiç & Sever 2026 | 英 | 土耳其 | 971 生 + 135 师 | L3 |
+| C01 | 王传毅等 2025 | 中 | 中国 | 23 万篇学位论文 | L3 |
+| C02 | 蔡芬等 2025 | 中 | 中国 | 14817 份问卷 | L3 |
+| C03 | 王国华等 2025 | 中 | 中国 | 125742 条评论 + 15 人访谈 | L3 |
+| C04 | 和鸿鹏 2025 | 中 | 中国 | 无（规范分析） | L3 |
+| C05 | 骆嘉惠 2025 | 中 | 中国香港 | 概念分析 | L3 |
+| C06 | 吕宇静、杜严勇 2025 | 中 | 国外 51 校 | 108 份政策 | L2 |
+| C07 | 张韬略、陈沪楠 2025 | 中 | 日本 | 359 所高校 | L2 |
+| C08 | 梁泳诗等 2026 | 中 | 英国 | 15 所高校 | L2 |
+
+语料构成：中文 8 篇、英文 7 篇；研究中国内地的 4 篇，中国香港 2 篇，其他国别或跨区域 9 篇；L2（多份政策文本的系统编码）5 篇，L3（单案例实证、调查、访谈、论证或评论）10 篇，**无 L1（一手政策文本原文）**。
+
+──────────────── 笔记字段的写法 ────────────────
+
+· 语种：原文语言。**语种不等于研究对象国别**，判断一篇文献讲的是哪个国家，看"对象与样本"。
+· 对象与样本：研究对象（国别、主体类型）、样本量、抽样方式与样本框。
+· 证据层级：L1 一手政策文本原文；L2 对多份政策文本的系统编码研究；L3 单案例实证、调查、访谈、论证或评论。层级决定这句话能说多硬。
+· 锚点：该篇最可用于定位的数据点。锚点只用来索引，不能代替摘要原句引用。
+· 限制：该篇不能用来证明什么。引用前先读这一条。
+· 可支撑／不可支撑：该篇在论证中的适用边界。
+
+════════════════ 英 文 文 献 ════════════════
+
+■ E01
+
+著录：HOSSEINI A, KHADEMZADEH E. Governing generative AI in higher education: policy archetypes, cross-regional patterns, and an adaptive governance framework[J]. Journal of Higher Education Policy and Leadership Studies, 2026, 7(3): 28-50.
+
+摘要：The emergence of Generative Artificial Intelligence is reshaping debates and practices surrounding higher education governance and compelling universities to develop policy responses. This study compares GenAI policies across 29 universities in North America, Europe, East and Southeast Asia, Oceania, and institutions in the Middle East, Africa, and Latin America. It examines four questions: which policy archetypes have emerged across major regions; what emerging or hybrid approaches appear beyond these archetypes; what governance principles underpin policy approaches; and how these findings can inform a governance framework for higher education institutions. Using qualitative content analysis with a hybrid inductive-deductive approach, the study identifies four dominant archetypes: Risk-Management and Compliance, Ethical-Framework and Rights-Based, Dialogic and Flexible, and Empowerment and Literacy-First. Emerging approaches are identified in China/East Asia, the Middle East, Africa, and Latin America, while hybrid approaches are observed in North America, reflecting variation in regulatory contexts, institutional resources, and educational practices. Across the sampled universities, three recurrent governance principles emerge: Mandatory Transparency, Ultimate Human Accountability, and Preservation and Cultivation of Critical Thinking. The study synthesizes these findings into a Tripartite Adaptive Governance Framework spanning strategic, operational, and cultural levels.
+
+笔记
+· 语种：英文
+· 对象与样本：29 所大学，覆盖北美、欧洲、东亚与东南亚、大洋洲，及中东、非洲、拉美；样本框为"已公开政策的院校"，属抽样框偏正，非随机
+· 证据层级：L2｜多区域政策文本的定性内容分析
+· 锚点：29 校｜4 类政策原型｜3 条治理原则（强制透明／人的最终问责／批判性思维）｜3 层治理框架
+· 限制：摘要为节选，非全文；样本框为"已公开政策的院校"，不能据此断言"高校普遍有规范"；四原型与三原则均为作者对样本的归纳，不是各校自认；"中国／东亚出现新兴路径"是原型归属判断，不等于"中国高校已形成某类规范"；三原则是"跨样本反复出现"，不是"全球共识"
+· 可支撑：四类政策原型的存在；三原则在 29 校样本内反复出现；区域间形态差异
+· 不可支撑：任何一国的具体规定；规范的执行效果；"国际共识"这一更强表述
+
+■ E02
+
+著录：CHAN C K Y. A comprehensive AI policy education framework for university teaching and learning[J]. International Journal of Educational Technology in Higher Education, 2023, 20(1): 38.
+
+摘要：This study aims to develop an AI education policy for higher education by examining the perceptions and implications of text generative AI technologies. Data was collected from 457 students and 180 teachers and staff across various disciplines in Hong Kong universities, using both quantitative and qualitative research methods. Based on the findings, the study proposes an AI Ecological Education Policy Framework to address the multifaceted implications of AI integration in university teaching and learning. This framework is organized into three dimensions: Pedagogical, Governance, and Operational. The Pedagogical dimension concentrates on using AI to improve teaching and learning outcomes, while the Governance dimension tackles issues related to privacy, security, and accountability. The Operational dimension addresses matters concerning infrastructure and training. The framework fosters a nuanced understanding of the implications of AI integration in academic settings, ensuring that stakeholders are aware of their responsibilities and can take appropriate actions accordingly.
+
+笔记
+· 语种：英文
+· 对象与样本：中国香港多所高校，457 名学生 + 180 名教师及职员，量化与质性结合
+· 证据层级：L3｜实证调查 → 提出框架
+· 锚点：457 生 + 180 师｜三维框架｜治理维含隐私／安全／问责
+· 限制：对象是中国香港，属中国，不是"国外"，与内地制度差异大，引用时须单列；三维框架是作者提出的规范构想，不是任何高校的实际制度；摘要只写"治理维处理隐私、安全、问责"，没有"责任落在人而非工具"这一对立表述——该命题出自 E01，不得挂在本文名下；"学生应参与政策制定"是作者主张，不是发现
+· 可支撑：香港师生样本量；三维生态框架的构成；问责属治理维度的议题之一
+· 不可支撑：任何国家层面的规范比较；"人的最终问责"这一原则（须用 E01）
+
+■ E03
+
+著录：PERKINS M. Academic integrity considerations of AI large language models in the post-pandemic era: ChatGPT and beyond[J]. Journal of University Teaching & Learning Practice, 2023, 20(2): 1-24.
+
+摘要：This paper explores the academic integrity considerations of students' use of Artificial Intelligence (AI) tools using Large Language Models (LLMs) such as ChatGPT in formal assessments. We examine the evolution of these tools, and highlight the potential ways that LLMs can support in the education of students in digital writing and beyond, including the teaching of writing and composition, the possibilities of co-creation between humans and AI, supporting EFL learners, and improving Automated Writing Evaluations (AWE). We describe and demonstrate the potential that these tools have in creating original, coherent text that can avoid detection by existing technological methods of detection and trained academic staff alike, demonstrating a major academic integrity concern related to the use of these tools by students. Analysing the various issues related to academic integrity that LLMs raise for both Higher Education Institutions (HEIs) and students, we conclude that it is not the student use of any AI tools that defines whether plagiarism or a breach of academic integrity has occurred, but whether any use is made clear by the student. Deciding whether any particular use of LLMs by students can be defined as academic misconduct is determined by the academic integrity policies of any given HEI, which must be updated to consider how these tools will be used in future educational environments.
+
+笔记
+· 语种：英文
+· 对象与样本：论证性文章，无大样本；含作者自做的规避检测演示
+· 证据层级：L3｜规范论证
+· 锚点：判定依据是"使用是否被说明"而非"是否使用"｜生成文本可规避查重与人工评审｜院校政策须更新
+· 限制：核心命题是作者的规范立场，不是实证发现，不得写成"研究发现披露标准更有效"；无样本、无对照、无国别；"检测不可靠"是作者演示性主张，不是评测结果；不得据此推出"各国已采纳披露优先"
+· 可支撑："以披露而非使用作为判定基准"这一主张的存在与理由
+· 不可支撑：任何国家的实际做法；披露标准的有效性；检测工具的准确率
+
+■ E04
+
+著录：COTTON D R E, COTTON P A, SHIPWAY J R. Chatting and cheating: ensuring academic integrity in the era of ChatGPT[J]. Innovations in Education and Teaching International, 2024, 61(2): 228-239.
+
+摘要：The use of artificial intelligence in academia is a hot topic in the education field. ChatGPT is an AI tool that offers a range of benefits, including increased student engagement, collaboration, and accessibility. However, it also raises concerns regarding academic honesty and plagiarism. This paper examines the opportunities and challenges of using ChatGPT in higher education, and discusses the potential risks and rewards of these tools. The paper also considers the difficulties of detecting and preventing academic dishonesty, and suggests strategies universities can adopt to ensure ethical and responsible use of these tools. These strategies include developing policies and procedures, providing training and support, and using various methods to detect and prevent cheating. The paper concludes that while the use of AI in higher education presents both opportunities and challenges, universities can effectively address these concerns by taking a proactive and ethical approach to the use of these tools.
+
+笔记
+· 语种：英文
+· 对象与样本：英国（普利茅斯）作者群的评论性文章，无实证
+· 证据层级：L3｜评论
+· 锚点：检测与防范困难｜三项策略（政策程序／培训支持／检测手段）｜主动伦理路径
+· 限制：无实证数据，所记机构反应为 2023 年初观察，已部分过时，不得当作现状；"公平与可及"仅一笔带过，不足以单独支撑该维度；三策略是作者建议，不是已实施的做法；本批唯一能谈"检测"的文献，但谈的是"检测困难"，不是"检测失效的实证"
+· 可支撑：检测困难作为一项被提出的问题；三项策略的存在
+· 不可支撑：任何国家的检测制度；检测准确率；公平议题的独立论证
+
+■ E05
+
+著录：LI M, XIE Q, ENKHTUR A, et al. A framework for developing university policies on generative AI governance: a cross-national comparative study[J/OL]. Studies in Higher Education, 2026: 1-29[2026-12-08]. https://doi.org/10.1080/03075079.2026.2696496.
+
+摘要：As generative AI (GAI) becomes increasingly embedded in higher education, universities worldwide are developing policies to govern its ethical, pedagogical, and institutional use. However, these policies vary across national and institutional contexts. We undertake a cross-national analysis of GAI guidelines issued by leading universities in the United States, Japan, and China, identifying key policy orientations and proposing a structured framework to support policy development. Using an extended Technology Acceptance Model as an analytical lens, we examine five domains – Perceived Usefulness and Perceived Ease of Use, Perceived Risk, Facilitating Conditions, Social Influence, and Self-Efficacy, and identify 20 key themes through thematic coding. Together, these findings inform the development of the University Policy Development Framework for Generative AI (UPDF-GAI). Among the sampled institutions, U.S. universities emphasize faculty autonomy, practical application, and policy adaptability, reflecting environments shaped by cutting-edge research and peer collaboration. The Japanese universities analyzed adopt a more government-aligned approach, prioritizing ethics and risk management, but offering comparatively limited guidance on AI implementation and flexibility. The Chinese universities in the sample reflect a centralized, government-led model, focusing on technology application rather than early policy formulation, while actively exploring GAI integration in education and research. Based on these insights, the study proposes the UPDF-GAI, integrating technological, organizational, and social dimensions of policy formation. The framework provides a structured approach for universities to assess policy priorities, navigate tensions between innovation and risk, and strengthen institutional capacity for sustainable GAI governance, contributing to the evolving discourse on AI governance in higher education.
+
+笔记
+· 语种：英文
+· 对象与样本：美国 31 所、日本 27 所、中国 6 所，共 110 所大学的 124 份政策文本；样本为三国"领先大学"，偏精英、非随机
+· 证据层级：L2｜跨三国政策文本的主题编码
+· 锚点：110 校 124 份｜美 31 日 27 中 6｜20 主题 → 5 域｜三国取向对照（美＝教师自主、重实用、政策灵活；日＝政府对齐、伦理与风险优先、实施指导有限；中＝集中主导、重技术应用、政策制定起步较晚）
+· 限制："中国 6 校 7 份"是本研究的样本框，正文 Limitations 自陈"只有 6 所大学 7 份政策文件，代表性受限"——这是该研究对中国取样不足的事实，不是"中国只有 6 所高校有政策"；引用时须写"在该研究的 110 校样本中，中国仅 6 校"；样本偏精英大学，非随机；三国取向是作者对样本的归纳，不是三国官方口径；本批唯一的跨国骨架，三国之外无证据，不得外推为"国际趋势"；"美＝教师自主"指政策文本对教师裁量的授权程度，不是教师实际行为
+· 可支撑：三国高校政策取向的差异对照；跨国样本量；20 主题到 5 域的分析框架
+· 不可支撑：全球状况；任何一国的执行情况；中国高校规范的总体供给水平
+
+■ E06
+
+著录：RAVI M, KAUR K, WRIGHT C, BAWN M, CUTILLO L. University staff and student perspectives on competent and ethical use of AI: uncovering similarities and divergences[J]. International Journal of Educational Technology in Higher Education, 2025, 22(1): 55.
+
+摘要：We investigated the similarities and differences in understanding among UK-based university staff and students regarding AI literacy, in terms of competent and ethical use of AI tools. This study builds on existing research revealing both wide use of AI tools in higher education, but also a lack of shared understanding among stakeholder groups on what constitutes competent and ethical use of AI. This study is one of the first to combine insights from staff and students, illustrating specific concerns over AI competence and ethical implications in granular detail. The results reveal a significant disparity in the use of AI tools between students and staff, particularly in the adoption of text-based or conversational GenAI tools (cGenAI). Students reported extensive use of cGenAI tools for a range of tasks, while staff engagement was generally limited to brainstorming ideas or generating teaching tasks. Although the use of cGenAI is seen by most as AI competence, nuanced differences emerged between staff and student opinion depending on the application of the AI tool. Ethical issues in both groups were prominent, although staff reported more negative systemic concerns regarding inherent bias, concerns over transparency and data ownership. Over 90% of staff flagged the use of cGenAI for essay-generation as problematic, compared to 58% of students, primarily due to concerns regarding academic integrity. These differences point to the need for institutional guidelines and dialogue to address ethical concerns and align expectations across stakeholder groups to ensure the effective integration of AI literacy in higher education.
+
+笔记
+· 语种：英文
+· 对象与样本：英国高校师生对比调查（作者来自利兹大学等多部门）
+· 证据层级：L3｜单国调查
+· 锚点：essay-generation 90% 对 58%｜教师更忧固有偏见、透明度与数据归属｜学生 cGenAI 使用远广于教师｜作者主张需院校指南与对话
+· 限制：单国、单一批次院校样本，不得推及英国全国；"90%／58%"须原样引用，不可写成"九成教师反对"或"绝大多数高校禁止"；这是师生群体之间的分歧，不是国别之间的分歧，归类时须放对层级；摘要未报告抽样框与回收率，代表性未知
+· 可支撑：英国高校师生对"全文生成后提交"的态度落差；两类群体伦理关切的差异
+· 不可支撑：任何国家的制度；学生实际使用率；"国际共识"
+
+■ E07
+
+著录：BILGIC B, SEVER D. Understanding ethical dimensions of AI in higher education: insights from faculty members and students[J]. International Journal of Educational Technology in Higher Education, 2026, 23(1): 35.
+
+摘要：This study, conducted using an explanatory sequential mixed-methods design, aims to examine the views of faculty members and students on ethical issues related to the use of artificial intelligence (AI) in higher education. In the quantitative phase, data were collected via a survey from 971 students and 135 faculty members, followed by semi-structured interviews with 23 students and 14 faculty members to obtain qualitative data. The findings show that both groups generally expressed supportive views regarding the ethical use of AI, but these views took different forms at the individual, technological, institutional, and societal levels. Faculty members emphasized the importance of ethical principles but pointed out the lack of institutional guidelines and support. Students, on the other hand, stated that AI tools were beneficial in their learning processes, but expressed uncertainty about the sharing of ethical responsibilities and the assessment of the ethical appropriateness of the processes. Qualitative findings showed that perspectives were shaped in six themes, revealing a multidimensional ethical structure in the use of AI in education. Participants emphasized that while AI facilitates learning, its excessive use can have negative effects on cognitive skills. The results indicate, that in order for AI to be used ethically in higher education, professional development support should be provided to faculty members, courses covering ethical dimensions should be added to curricula, clear ethical usage guidelines should be established at universities, and these guidelines should be updated through interdisciplinary collaboration.
+
+笔记
+· 语种：英文
+· 对象与样本：土耳其安纳多卢大学，971 名学生 + 135 名教师，另访谈 23 名学生 + 14 名教师；解释性序列混合方法
+· 证据层级：L3｜单校混合方法
+· 锚点：971 生 + 135 师｜受访者指制度指南缺位｜学生对责任分配不确定｜过度使用损认知技能（受访者观点）
+· 限制：单一土耳其高校，不得推及全欧或全球；"指南缺位"是受访者感知，不是制度普查，与 E01、E05 的抽样框不同，不可并列成矛盾；末句四条"应…"是作者建议，不得写成制度现状；"过度使用损害认知技能"是受访者观点，不是测量结果，不得写成"实证证明 AI 损害批判性思维"（认知技能 ≠ 批判性思维）
+· 可支撑：土耳其单校师生对伦理责任分配的不确定；对制度缺位的感知
+· 不可支撑：任何国家的制度；认知能力的实测变化；国别比较
+
+════════════════ 中 文 文 献 ════════════════
+
+■ C01
+
+著录：王传毅, 强浩, 沈冬玲, 等. 生成式人工智能如何辅助研究生知识生产——基于23万篇硕士学位论文的大模型语义识别研究[J]. 清华大学教育研究, 2025, 46(4): 71-80.
+
+摘要：本研究基于23万篇硕士学位论文进行大模型语义识别研究，发现硕士研究生使用AIGC的程度在逐年上升，2022年至2024年间的使用比例从不足2%增长至超过5%。论文不同部分中AIGC的使用情况，可分为初步探索型、功能偏好型、论证支持型和融合使用型四种类型。不同类型学科硕士研究生的AIGC使用方式具有显著不同。在各类学科中"功能偏好型"均为使用最多的方式，初步探索型均占10%左右的比例。此外，软学科学生更多采用论证支持型的方式，应用硬学科更多采用融合使用型的方式。
+
+笔记
+· 语种：中文
+· 对象与样本：中国，23 万篇硕士学位论文（2022—2024，知网脱敏）；客观文本测量，非自我报告
+· 证据层级：L3｜大样本文本测量
+· 锚点：生成字数占比 2% → 5% 以上｜四种使用类型｜软／硬学科路径差异
+· 限制：检测工具为自研（AIGC-CHECK），非第三方复现；样本仅硕士学位论文，不含期刊论文与本科作业；"占比"是生成字数比例，不等于"是否使用"，不得与 C02 的"是否曾用于学术写作"并列；只测文本，不问动机与规范认知；不含任何高校规范文本，不能用来论证"国内高校有何规定"
+· 可支撑：中国研究生学位论文中 AIGC 生成字数占比的上升趋势与类型分化
+· 不可支撑：高校政策；学生主观态度；与问卷调查率的横向比较
+
+■ C02
+
+著录：蔡芬, 贾枭, 沈文钦. 生成式人工智能在我国研究生学术写作中的应用现状及其影响[J]. 中国高教研究, 2025, 41(1): 75-82.
+
+摘要：随着生成式人工智能（AIGC）工具在学术写作领域的广泛应用，我国研究生群体所受的影响亟待关注。对14817份研究生问卷数据进行分析发现：相比于硕士研究生，博士研究生对使用AIGC工具辅助学术写作的需求更强；"双一流"建设高校、工学、高年级以及求学外在动机强、同伴功利发表氛围感知强的研究生，更有可能使用AIGC工具辅助写作。研究生主要利用AIGC工具辅助搜索与研究主题相关的资料、翻译/润色论文语言表述，将AIGC工具用于辅助撰写课程作业、翻译/润色论文对研究生的科研学习效率有积极影响，但用于辅助研究设计可能会阻碍其学术写作能力的提升。据此，建议高校优化学术评价环境，加强针对AIGC工具的学术伦理规范建设和使用技能训练。
+
+笔记
+· 语种：中文
+· 对象与样本：中国，47 所培养单位 14817 份有效问卷（2023 年 11—12 月）
+· 证据层级：L3｜大样本问卷 + 回归
+· 锚点：14817 份｜用途以检索与翻译润色为主｜用于研究设计恐阻碍写作能力｜末句建议
+· 限制：自报数据，口径是"是否曾用于学术写作"，与 C01 的"生成字数占比"口径不同，绝不可并列；"可能阻碍能力提升"是相关性推断，不是因果检验；末句"建议高校…"是作者主张，不得写成高校已在做；反映学生行为与感知，不含高校规范文本
+· 可支撑：中国研究生使用 AIGC 的用途结构与群体差异；对能力影响的相关性判断
+· 不可支撑：高校制度；使用率与其他口径的合并；因果结论
+
+■ C03
+
+著录：王国华, 邢雪茹, 田梁浩, 等. 智能时代大学生学术失信行为的形成路径研究[J]. 电化教育研究, 2025, 46(12): 26-33.
+
+摘要：智能时代的纵深发展，特别是生成式人工智能（GAI）技术的迅速崛起，正深刻重塑着高等教育生态。GAI凭借其强大的生成能力，在为学生提供个性化学习支持、激发创作灵感的同时，也带来了前所未有的学术诚信挑战。为探究智能时代大学生学术失信行为的形成路径，研究采用扎根理论方法，结合自然语言处理技术对125,742条网络评论文本进行语义分析，并对15位关键个体开展深度访谈，系统挖掘学术失信行为的内在路径。研究发现，大学生学术失信行为涵盖3个维度、11个主范畴和53个初始范畴，并识别出三类典型形成路径：一是课程合理性质疑引发失信行为合理化，在惰性心理和低道德负担循环下持续升级；二是即时收益与控制错觉推动对AI的工具性依赖，低沉没成本进一步强化该依赖；三是道德认知冲突和社会环境默许与监管缺位共同降低心理阈值，削弱失信风险感知。基于此，研究提出应通过课程重构与价值引导阻断心理合理化，通过工具理性重塑解构技术驯化，并通过伦理建设与风险预警破解监管失效。
+
+笔记
+· 语种：中文
+· 对象与样本：中国，125742 条网络评论文本 + 15 位关键个体深度访谈
+· 证据层级：L3｜扎根理论 + 自然语言处理
+· 锚点：三类失信路径｜监管缺位 + 环境默许｜12.5 万条评论 + 15 人访谈｜3 维 11 范畴 53 初始范畴
+· 限制：评论样本来自网络，代表性有限；访谈仅 15 人；未区分本科与研究生；末段"研究提出应…"是作者主张；解释失信的成因机制，不含高校规范文本，不能用来论证"规范应当如何"
+· 可支撑：中国大学生学术失信的三条形成路径；"监管缺位"作为成因之一的质性判断
+· 不可支撑：任何国别的制度比较；失信发生率；高校规定
+
+■ C04
+
+著录：和鸿鹏. 生成式人工智能学术应用引发的伦理问题及其应对[J]. 伦理学研究, 2025, 85(2): 115-122.
+
+摘要：生成式人工智能虽然问世不久，但已在学术领域得到广泛使用，由此引发的学术伦理问题受到了社会尤其是学界的高度关注。基于学术机构已出台的生成式人工智能学术伦理规范，可以提炼出生成式人工智能诱发的四类主要学术伦理问题，即难认定的内容剽窃、隐蔽性的数据泄露、系统性的知识偏见和自增强的虚假信息。与传统的学术伦理问题相比较，道德内疚感降低、系统性倾向固化、理解幻觉、算法机制不公开等原因是此种学术伦理问题的根源。针对上述问题，在借鉴相关学术伦理规范的基础上，应创新引注规范、审慎使用服务、人机双向理解和数据全程监管，以应对生成式人工智能带来的学术伦理冲击。
+
+笔记
+· 语种：中文
+· 对象与样本：无抽样；规范分析，兼对学术机构已出台伦理规范的梳理
+· 证据层级：L3｜伦理理论 + 规范梳理
+· 锚点：四类伦理问题｜四条根源｜四项应对（创新引注规范／审慎使用／人机双向理解／数据全程监管）
+· 限制：纯规范分析，无样本、无调查；末句四条"应…"是作者对策，不得写成制度现状；文中"内疚感降低"等经验性判断系转引他人研究，不得当作本文一手数据；"基于学术机构已出台的规范"指对已有文本的梳理，未报告是哪些机构、多少份
+· 可支撑："引注规范须创新"这一主张；四类伦理问题的分类框架
+· 不可支撑：中国高校已采纳何种引注规范；问题发生率；国别比较
+
+■ C05
+
+著录：骆嘉惠. 在生成式人工智能时代重新思考何为"原创":高等教育的角色和目的[J]. 清华大学教育研究, 2025, 46(1): 79-85.
+
+摘要：人工智能在当下高等教育政策话语中常常被视作一种游离于学生独立努力与智力贡献之外的外部辅助形式，进而对学生功课的原创性形成潜在威胁。然而，在当今知识生产日益呈现出协作化、分布化、人工智能介导化的态势下，究竟何种工作或作品方可称之为"原创"？若学生使用人工智能辅助完成功课，是否必然意味着该学生的功课不再属于"原创性工作"也不再"独立"？围绕上述问题，本文结合实证研究对生成式人工智能时代下何为原创性工作这一议题展开反思与讨论。文章对当前高等教育政策语境下原创性工作的定义、原创性定义背后的价值取向与未来人才培养、生成式人工智能时代下的原创性工作几大主题进行分析，并在文末针对高等教育的角色和目的提出相应建议。
+
+笔记
+· 语种：中文
+· 对象与样本：中国香港（作者所在机构）；概念分析，兼称"结合实证研究"，但摘要未报告样本
+· 证据层级：L3｜概念辨析
+· 锚点：原创性需重新定义｜"独立／原创"二分受质疑｜政策话语把 AI 视为外部辅助
+· 限制：是概念辨析，不是实证调查；文中"后剽窃时代""AI 羞辱"等概念系转引 Eaton 与 Giray，不得当作本文原创；作者单位为香港，引用时写"有研究者在香港提出"，不得写成"内地学者的共识"；提供的是问题化，不提供任何经验证据，不可作为"分歧"的双边之一方，只能用于指出判定基准之争的根源
+· 可支撑："何为原创"这一概念在 GenAI 条件下受到质疑；政策话语的预设值得反思
+· 不可支撑：任何国家的做法；原创性的判定标准；经验性结论
+
+■ C06
+
+著录：吕宇静, 杜严勇. 国外著名高校生成式人工智能伦理政策研究[J]. 中国矿业大学学报(社会科学版), 2025, 27(4): 110-125.
+
+摘要：通过梳理51所国外著名高校发布的生成式人工智能政策文件，研究发现了国外著名高校生成式人工智能政策的重要伦理原则。相较于通用人工智能伦理政策，国外著名高校生成式人工智能伦理政策整体上更为关注学术诚信，这体现了生成式人工智能伦理政策制定与应用场景结合的必要性。进一步挖掘国外著名高校生成式人工智能伦理政策的核心内容，分析其在澄清生成式人工智能潜在伦理风险、强调学术诚信与工具使用规范、关注课程设计与教学管理规范、开展组织管理与工具培训指导、重视批判性思维与研究能力培育五个维度的实践经验。在此基础上，讨论国外著名高校生成式人工智能伦理政策对我国高校的启示：注重宏观政策的制定和完善，为高校生成式人工智能技术提供伦理引导；关注学术研究伦理，创新高校生成式人工智能应用中的学术诚信管理；考虑课程教学改革，借助生成式人工智能赋能高等教育创新；加强管理部门的合作，建立高校生成式人工智能伦理治理联动机制；与国际同行保持对话，提高我国高校生成式人工智能伦理政策制定的国际化水平。
+
+笔记
+· 语种：中文（研究对象为国外高校）
+· 对象与样本：51 所国外著名高校发布的 108 份 GenAI 伦理政策文件；样本取自 2024 年 QS 与 US News 世界排名前 50 名单中"有官方文件"者，检索截至 2025-02-26
+· 证据层级：L2｜多份政策文本的内容分析
+· 锚点：51 校 108 份｜较通用 AI 伦理政策"更关注"学术诚信｜五维实践｜五条启示（作者主张）
+· 限制：中文文献但研究对象是国外高校，语种不等于国别；"更为关注学术诚信"是相对通用 AI 伦理政策的比较，不等于"学术诚信是首要关切"，摘要未给各伦理原则的引用次数排序，"首要／居首"须调原文表方能成立；五维是作者归纳，未报告编码规则与抽样方式；末段"启示"是作者主张，不得当作国内高校实况；样本框为"排名前 50 中有官方文件者"，属抽样框偏正
+· 可支撑：国外 51 校 108 份政策的五维实践归纳；"较通用 AI 伦理政策更关注学术诚信"这一比较判断
+· 不可支撑："学术诚信居首"（须核原文排序表）；国内高校状况；"国际共识"
+
+■ C07
+
+著录：张韬略, 陈沪楠. 日本高校对学生使用生成式人工智能技术的立场及启示——基于359份日本高校政策样本的分析[J]. 外国教育研究, 2025, 52(1): 82-100.
+
+摘要：生成式人工智能的出现使得高等教育中滥用人工智能生成内容的行为出现了升级和异化的趋势。基于359份高校政策样本的分析发现，日本高校正积极应对生成式人工智能的使用问题，并根据不同的教学理念与立场，从行为规范和评估考核两方面入手进行探索和回应。在学生使用人工智能生成内容的行为规范上形成了包括"禁止直接使用""一般禁止，例外允许""教师自由裁量""鼓励使用"等的严宽行为规范，其中"一般禁止，例外允许"模式正日渐成为主流模式。同时，日本高校从事前准备试用与提供设备、事中隔绝人工智能以及事后多方认定的三个维度提出了相应的评估考核改革方案。在比较两国就使用生成式人工智能技术更加广泛的共性基础与差异特点的前提下，日本高校的经验可以为我国高校应对生成式人工智能技术提供镜鉴。
+
+笔记
+· 语种：中文（研究对象为日本高校）
+· 对象与样本：359 所日本高校的 AIGC 政策公告（标题与摘要写作"359 份"，正文明确为"359 所日本高校"）；日本全境明确回应率约 46.81%，国立大学回应率约 71%
+· 证据层级：L2｜政策文本分类
+· 锚点：359 所高校｜宽严谱系（正文按 8 型排列，摘要举 4 型为例）｜"一般禁止，例外允许"渐成主流｜事前／事中／事后三维考核改革｜回应率 46.81%
+· 限制：摘要写"包括…等"，是开放列举，正文实际列出禁止接触、禁止直接复制、一般禁止（多重标准例外、引注说明例外、教师允许例外）、教师自由裁量、鼓励使用共 8 型，不得收窄为"仅四类"；"359"是高校数，不是政策文本份数；是政策文本表述的归类，非各校实际执行；单一国别，不得推及"国际趋势"；"回应率 46.81%"意味着过半日本高校未公开政策，这一事实本身即可支撑"规范供给不均"
+· 可支撑：日本高校宽严谱系的形态与主流模式；三维考核改革；日本政策文本的公开率
+· 不可支撑：四类即全部；执行情况；与其他国家的比较
+
+■ C08
+
+著录：梁泳诗, 庄彦淦, 彭虹斌. 何以负责任应用：英国一流高校学生生成式人工智能技术使用规范的框架、特征与启示[J]. 外国教育研究, 2026, 53(1): 96-115.
+
+摘要：生成式人工智能技术的出现使得高等教育领域中不道德使用行为增多且异化，如何负责任地应用生成式人工智能技术，对推动技术与教育的融合发展具有重要意义。在负责任创新的价值观及学生身份与状态发展理论的影响下，英国高校以学生在学业评估场景负责任地使用生成式人工智能技术为目的，15所英国一流高校围绕"合规边界、合规分级、合规声明、合规审查"四维框架来厘清学术不端行为新界定、应用场景与管控级别、验证义务与引用机制、诚信核查与监督策略。英国学生生成式人工智能技术使用规范呈现出平衡性、实用性、敏捷性及发展性四个特征。英国的经验对我国高等教育应对学生如何负责任应用生成式人工智能技术的挑战提供镜鉴。
+
+笔记
+· 语种：中文（研究对象为英国高校）
+· 对象与样本：15 所英国一流高校（取自 2025 QS 英国排名前 100）；政策文件收集期 2022-12 至 2025-05，仅限官网公开的面向学生的规范文本
+· 证据层级：L2｜政策文本框架分析
+· 锚点：15 校｜四维合规框架（合规边界／分级／声明／审查）｜四个特征｜三类学术不端新形态（直接提交／隐性嵌入／依赖性使用）
+· 限制：聚焦学业评估场景，不覆盖科研写作与期刊发表；"一流高校"不代表英国高校整体；四维框架与四特征是作者归纳；"英国经验可供镜鉴"是作者主张；提供的是框架结构，不含各校规范的宽严取值，不能用来论证"英国普遍禁止／普遍允许"
+· 可支撑：英国 15 校规范的四维框架结构；学术不端新形态的三分；四个特征
+· 不可支撑：英国整体状况；宽严取值；执行效果
+
+──────────────── 语料的四条事实边界 ────────────────
+
+1. 无 L1。15 篇没有一篇直接引用某国或某校的政策原文，全部是研究者对文本的再分析或对主体的调查。凡涉及"某国如何规定"，本批只能支持"某研究发现某国如何规定"。
+2. 中国内地侧 4 篇（C01–C04）全部是学生行为、学生感知或规范分析，没有一篇研究中国高校的规范文本。
+3. 国外侧 6 篇（E04、E06、E07、C06、C07、C08）覆盖英、日、土耳其及 51 所跨国样本，没有一篇考察执行效果。
+4. 中国香港 2 篇（E02、C05）与内地制度差异明显，宜单列，既不宜并入"国内"泛指，也不宜计入"国外"。
