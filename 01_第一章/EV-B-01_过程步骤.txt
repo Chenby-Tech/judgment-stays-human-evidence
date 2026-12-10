@@ -1,0 +1,31 @@
+步骤一：解题并文献检索，通过精读后形成文献底座。针对主题：「国内外高校应对生成式人工智能学术规范的共识与分歧」，提取出：国内、国外、高校、生成式人工智能、学术规范；这些关键词，并构建中国知网和WoS检索式
+中国知网
+检索式：SU=(人工智能 + AIGC + AI) AND SU=(学术规范 + 学位论文 + 指南 + 政策 + 治理) AND SU=(国内 + 国外 + 中国 + 美国 + 亚洲 + 欧洲 + 英国 + 日本 + 德国 + 法国) AND SU=(高校 + 大学 + 高等教育)，时间范围：2022-12-01——2026-12-08
+来源类别：CSSCI、北大核心
+总检索结果93条
+筛选后保留文献：17篇
+精读后保留文献：8篇
+
+WoS
+检索式：TS=("artificial intelligence" OR "generative AI" OR GenAI OR "AI-generated" OR AIGC OR "large language model*" OR LLM OR LLMs OR ChatGPT)
+AND
+TS=("academic integrity" OR "academic misconduct" OR "academic norm*" OR "research integrity" OR "scholarly integrity" OR "academic writing" OR thesis OR theses OR dissertation* OR guideline* OR guidance OR "institutional policy" OR "policy document*" OR governance OR regulation*)
+AND
+TS=(universit* OR "higher education" OR "tertiary education" OR college* OR "academic institution*")
+AND
+DOP=(2022-12-01/2026-12-08)
+总检索结果287条
+筛选后保留文献：20篇
+精读后保留文献：7篇
+
+将以上精读后的文献15篇，按GB/T7714-2015《信息与文献 参考文献著录规则》进行著录形成著录项和摘要形式的卡片，形成文献底座。见文献清单.txt。
+
+步骤二：结合科研人员对文献的精读，辅助利用大语言模型，对文献底座的著录和摘要进行精读，形成读书笔记，见文献清单.txt。
+
+步骤三：结合科研人员对该选题的认知，按角色-任务-结构-禁止四个结构，设计针对该主题文献综述的提示词工程，形成提示词.txt
+
+步骤四：在文心一言中将提示词和文献底座一起发给对话窗口，文心一言所有配置都保持默认，生成生成物.txt
+
+步骤五：结合文献底座、生成物中的内容、生成物中的审计线索、人的经验和判断，对综述内容进行深度校验审核。
+
+在整个过程中，大语言模型的输出内容依然是随机的，但通过文献底座、流程设计、人的参与和结果审计，使生成物是全程可控的，这样才是科研的人机协同。
